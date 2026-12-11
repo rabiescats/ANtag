@@ -3890,7 +3890,7 @@
                     "name": "[UR] : Unrealized Realities",
                     "date": 1764889200,
                     "zone": {
-                        "act47side_zone1": {
+                        "act47sre_zone1": {
                             "name": "Air Expo Columbia",
                             "stage": {
                                 "act47side_01": "UR-1 : Cacophonous Sky",
@@ -3904,7 +3904,7 @@
                                 "act47side_08": "UR-8 : Roosting Grounds"
                             }
                         },
-                        "act47side_zone2": {
+                        "act47sre_zone2": {
                             "name": "Exodus from Columbia",
                             "stage": {
                                 "act47side_ex01": "UR-EX-1 : Specialty Drinks Vending Machine",
@@ -4365,6 +4365,47 @@
                                 "act55side_s03#f#": "TL-S-3 : 日暖 <b>(Challenge)</b>",
                                 "act55side_s04": "TL-S-4 : 汛潮",
                                 "act55side_s04#f#": "TL-S-4 : 汛潮 <b>(Challenge)</b>"
+                            }
+                        }
+                    }
+                },
+                "act56side": {
+                    "name": "[DS] : Stars Don't Sleep",
+                    "date": 1796166000,
+                    "zone": {
+                        "act56side_zone1": {
+                            "name": "美梦时间",
+                            "stage": {
+                                "act56side_tr01": "DS-TR-1 : 幻想集",
+                                "act56side_01": "DS-1 : 小仙女",
+                                "act56side_02": "DS-2 : 藏宝屋",
+                                "act56side_03": "DS-3 : 兔子洞",
+                                "act56side_04": "DS-4 : 忘忧乡",
+                                "act56side_05": "DS-5 : 告别日",
+                                "act56side_06": "DS-6 : 旧回忆",
+                                "act56side_07": "DS-7 : 冒险记",
+                                "act56side_08": "DS-8 : 奇妙夜"
+                            }
+                        },
+                        "act56side_zone2": {
+                            "name": "嬉闹惊梦",
+                            "stage": {
+                                "act56side_ex01": "DS-EX-1 : 坏巫婆",
+                                "act56side_ex01#f#": "DS-EX-1 : 坏巫婆 <b>(Challenge)</b>",
+                                "act56side_ex02": "DS-EX-2 : 空心洞",
+                                "act56side_ex02#f#": "DS-EX-2 : 空心洞 <b>(Challenge)</b>",
+                                "act56side_ex03": "DS-EX-3 : 红纽扣",
+                                "act56side_ex03#f#": "DS-EX-3 : 红纽扣 <b>(Challenge)</b>",
+                                "act56side_ex04": "DS-EX-4 : 硬纸箱",
+                                "act56side_ex04#f#": "DS-EX-4 : 硬纸箱 <b>(Challenge)</b>",
+                                "act56side_ex05": "DS-EX-5 : 碎弹珠",
+                                "act56side_ex05#f#": "DS-EX-5 : 碎弹珠 <b>(Challenge)</b>",
+                                "act56side_ex06": "DS-EX-6 : 厚毛衣",
+                                "act56side_ex06#f#": "DS-EX-6 : 厚毛衣 <b>(Challenge)</b>",
+                                "act56side_ex07": "DS-EX-7 : 旧挎包",
+                                "act56side_ex07#f#": "DS-EX-7 : 旧挎包 <b>(Challenge)</b>",
+                                "act56side_ex08": "DS-EX-8 : 待继章",
+                                "act56side_ex08#f#": "DS-EX-8 : 待继章 <b>(Challenge)</b>"
                             }
                         }
                     }
@@ -8410,6 +8451,7 @@
         "weekly_2": "PR-B : Fierce Attack (Snipers & Casters)",
         "weekly_3": "PR-C : Unstoppable Charge (Vanguards & Supporters)",
         "weekly_4": "PR-D : Fearless Protection (Guards & Specialists)",
+        "act56side": "[DS] : Stars Don't Sleep",
         "act55side": "[TL] : Время, в путь",
         "act1museum": "Poly Vision Museum : Evolution",
         "act52side": "[YW] : Yet Another Wave",
@@ -13288,7 +13330,7 @@
             },
             "sidestory": {
                 "act47side": {
-                    "act47side_zone1": [
+                    "act47sre_zone1": [
                         "act47side_01"
                     ]
                 },
@@ -37545,6 +37587,306 @@
                 }
             }
         },
+        "enemy_10252_dctmcn": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone1": [
+                        "act56side_tr01",
+                        "act56side_01",
+                        "act56side_02",
+                        "act56side_03",
+                        "act56side_04",
+                        "act56side_05",
+                        "act56side_06",
+                        "act56side_07",
+                        "act56side_08"
+                    ],
+                    "act56side_zone2": [
+                        "act56side_ex01",
+                        "act56side_ex01#f#",
+                        "act56side_ex02",
+                        "act56side_ex02#f#",
+                        "act56side_ex03",
+                        "act56side_ex03#f#",
+                        "act56side_ex04",
+                        "act56side_ex04#f#",
+                        "act56side_ex05",
+                        "act56side_ex05#f#",
+                        "act56side_ex06",
+                        "act56side_ex06#f#",
+                        "act56side_ex07",
+                        "act56side_ex07#f#",
+                        "act56side_ex08",
+                        "act56side_ex08#f#"
+                    ]
+                }
+            }
+        },
+        "enemy_10244_dctdog": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone1": [
+                        "act56side_tr01",
+                        "act56side_01",
+                        "act56side_02",
+                        "act56side_03",
+                        "act56side_04",
+                        "act56side_05",
+                        "act56side_06",
+                        "act56side_07",
+                        "act56side_08"
+                    ]
+                }
+            }
+        },
+        "enemy_10243_dctppr": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone1": [
+                        "act56side_01",
+                        "act56side_02",
+                        "act56side_06",
+                        "act56side_07"
+                    ]
+                }
+            }
+        },
+        "enemy_10245_dcttur": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone1": [
+                        "act56side_02",
+                        "act56side_03",
+                        "act56side_04",
+                        "act56side_05",
+                        "act56side_06",
+                        "act56side_07",
+                        "act56side_08"
+                    ]
+                }
+            }
+        },
+        "enemy_10246_dcttus": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone1": [
+                        "act56side_02",
+                        "act56side_03",
+                        "act56side_04",
+                        "act56side_05",
+                        "act56side_06",
+                        "act56side_07",
+                        "act56side_08"
+                    ]
+                }
+            }
+        },
+        "enemy_10247_dctles": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone1": [
+                        "act56side_03",
+                        "act56side_07",
+                        "act56side_08"
+                    ]
+                }
+            }
+        },
+        "enemy_10249_dctthf": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone1": [
+                        "act56side_04",
+                        "act56side_08"
+                    ]
+                }
+            }
+        },
+        "enemy_10248_dctapm": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone1": [
+                        "act56side_05"
+                    ]
+                }
+            }
+        },
+        "enemy_10250_dctmst": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone1": [
+                        "act56side_06"
+                    ]
+                }
+            }
+        },
+        "enemy_10251_dctpmg": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone1": [
+                        "act56side_07",
+                        "act56side_08"
+                    ]
+                }
+            }
+        },
+        "enemy_1599_dctwch": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone1": [
+                        "act56side_08"
+                    ],
+                    "act56side_zone2": [
+                        "act56side_ex08",
+                        "act56side_ex08#f#"
+                    ]
+                }
+            }
+        },
+        "enemy_10251_dctpmg_2": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone2": [
+                        "act56side_ex01",
+                        "act56side_ex01#f#",
+                        "act56side_ex05",
+                        "act56side_ex05#f#",
+                        "act56side_ex07",
+                        "act56side_ex07#f#"
+                    ]
+                }
+            }
+        },
+        "enemy_10244_dctdog_2": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone2": [
+                        "act56side_ex01",
+                        "act56side_ex01#f#",
+                        "act56side_ex02",
+                        "act56side_ex02#f#",
+                        "act56side_ex03",
+                        "act56side_ex03#f#",
+                        "act56side_ex04",
+                        "act56side_ex04#f#",
+                        "act56side_ex05",
+                        "act56side_ex05#f#",
+                        "act56side_ex07",
+                        "act56side_ex07#f#",
+                        "act56side_ex08",
+                        "act56side_ex08#f#"
+                    ]
+                }
+            }
+        },
+        "enemy_10248_dctapm_2": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone2": [
+                        "act56side_ex02",
+                        "act56side_ex02#f#",
+                        "act56side_ex03",
+                        "act56side_ex03#f#",
+                        "act56side_ex07",
+                        "act56side_ex07#f#"
+                    ]
+                }
+            }
+        },
+        "enemy_10243_dctppr_2": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone2": [
+                        "act56side_ex02",
+                        "act56side_ex02#f#",
+                        "act56side_ex08",
+                        "act56side_ex08#f#"
+                    ]
+                }
+            }
+        },
+        "enemy_10247_dctles_2": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone2": [
+                        "act56side_ex02",
+                        "act56side_ex02#f#",
+                        "act56side_ex03",
+                        "act56side_ex03#f#",
+                        "act56side_ex06",
+                        "act56side_ex06#f#",
+                        "act56side_ex07",
+                        "act56side_ex07#f#",
+                        "act56side_ex08",
+                        "act56side_ex08#f#"
+                    ]
+                }
+            }
+        },
+        "enemy_10245_dcttur_2": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone2": [
+                        "act56side_ex03",
+                        "act56side_ex03#f#",
+                        "act56side_ex04",
+                        "act56side_ex04#f#",
+                        "act56side_ex06",
+                        "act56side_ex06#f#",
+                        "act56side_ex07",
+                        "act56side_ex07#f#",
+                        "act56side_ex08",
+                        "act56side_ex08#f#"
+                    ]
+                }
+            }
+        },
+        "enemy_10246_dcttus_2": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone2": [
+                        "act56side_ex03",
+                        "act56side_ex03#f#",
+                        "act56side_ex04",
+                        "act56side_ex04#f#",
+                        "act56side_ex06",
+                        "act56side_ex06#f#",
+                        "act56side_ex07",
+                        "act56side_ex07#f#",
+                        "act56side_ex08",
+                        "act56side_ex08#f#"
+                    ]
+                }
+            }
+        },
+        "enemy_10249_dctthf_2": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone2": [
+                        "act56side_ex04",
+                        "act56side_ex04#f#",
+                        "act56side_ex05",
+                        "act56side_ex05#f#",
+                        "act56side_ex08",
+                        "act56side_ex08#f#"
+                    ]
+                }
+            }
+        },
+        "enemy_10250_dctmst_2": {
+            "sidestory": {
+                "act56side": {
+                    "act56side_zone2": [
+                        "act56side_ex05",
+                        "act56side_ex05#f#",
+                        "act56side_ex06",
+                        "act56side_ex06#f#",
+                        "act56side_ex08",
+                        "act56side_ex08#f#"
+                    ]
+                }
+            }
+        },
         "enemy_10253_dsjxb": {
             "sidestory": {
                 "act55side": {
@@ -47137,7 +47479,7 @@
             },
             "sidestory": {
                 "act47side": {
-                    "act47side_zone2": [
+                    "act47sre_zone2": [
                         "act47side_ex02",
                         "act47side_ex02#f#",
                         "act47side_ex04",
@@ -71164,7 +71506,7 @@
         "enemy_10153_nsblon": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone1": [
+                    "act47sre_zone1": [
                         "act47side_01",
                         "act47side_tr01",
                         "act47side_02",
@@ -71181,7 +71523,7 @@
         "enemy_10146_nscola": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone1": [
+                    "act47sre_zone1": [
                         "act47side_01",
                         "act47side_tr01",
                         "act47side_02",
@@ -71198,7 +71540,7 @@
         "enemy_10147_nsbomb": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone1": [
+                    "act47sre_zone1": [
                         "act47side_01",
                         "act47side_02",
                         "act47side_07",
@@ -71210,7 +71552,7 @@
         "enemy_10149_nscan": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone1": [
+                    "act47sre_zone1": [
                         "act47side_tr01",
                         "act47side_03",
                         "act47side_04",
@@ -71223,7 +71565,7 @@
         "enemy_10148_nsmos": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone1": [
+                    "act47sre_zone1": [
                         "act47side_02",
                         "act47side_04",
                         "act47side_08"
@@ -71234,7 +71576,7 @@
         "enemy_10150_nsheat": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone1": [
+                    "act47sre_zone1": [
                         "act47side_04",
                         "act47side_06"
                     ]
@@ -71251,7 +71593,7 @@
         "enemy_10151_nspace": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone1": [
+                    "act47sre_zone1": [
                         "act47side_05",
                         "act47side_07",
                         "act47side_08"
@@ -71269,7 +71611,7 @@
         "enemy_10152_nstree": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone1": [
+                    "act47sre_zone1": [
                         "act47side_06",
                         "act47side_07",
                         "act47side_08"
@@ -71280,10 +71622,10 @@
         "enemy_1579_nstmom": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone1": [
+                    "act47sre_zone1": [
                         "act47side_08"
                     ],
-                    "act47side_zone2": [
+                    "act47sre_zone2": [
                         "act47side_ex08",
                         "act47side_ex08#f#"
                     ]
@@ -71293,7 +71635,7 @@
         "enemy_10146_nscola_2": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone2": [
+                    "act47sre_zone2": [
                         "act47side_ex01",
                         "act47side_ex01#f#",
                         "act47side_ex02",
@@ -71331,7 +71673,7 @@
         "enemy_10149_nscan_2": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone2": [
+                    "act47sre_zone2": [
                         "act47side_ex01",
                         "act47side_ex01#f#",
                         "act47side_ex03",
@@ -71351,7 +71693,7 @@
         "enemy_10153_nsblon_2": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone2": [
+                    "act47sre_zone2": [
                         "act47side_ex01",
                         "act47side_ex01#f#",
                         "act47side_ex02",
@@ -71375,7 +71717,7 @@
         "enemy_10148_nsmos_2": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone2": [
+                    "act47sre_zone2": [
                         "act47side_ex01",
                         "act47side_ex01#f#",
                         "act47side_ex03",
@@ -71391,7 +71733,7 @@
         "enemy_10147_nsbomb_2": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone2": [
+                    "act47sre_zone2": [
                         "act47side_ex02",
                         "act47side_ex02#f#",
                         "act47side_ex03",
@@ -71417,7 +71759,7 @@
         "enemy_10151_nspace_2": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone2": [
+                    "act47sre_zone2": [
                         "act47side_ex03",
                         "act47side_ex03#f#",
                         "act47side_ex05",
@@ -71439,7 +71781,7 @@
         "enemy_10152_nstree_2": {
             "sidestory": {
                 "act47side": {
-                    "act47side_zone2": [
+                    "act47sre_zone2": [
                         "act47side_ex06",
                         "act47side_ex06#f#",
                         "act47side_ex07",
@@ -99996,11 +100338,6 @@
                         "lt_10_03"
                     ]
                 },
-                "tower_n_12": {
-                    "tower_n_12": [
-                        "lt_12_03"
-                    ]
-                },
                 "tower_n_01": {
                     "tower_n_01": [
                         "lt_01_04"
@@ -100045,11 +100382,6 @@
                         "lt_10_03"
                     ]
                 },
-                "tower_n_12": {
-                    "tower_n_12": [
-                        "lt_12_03"
-                    ]
-                },
                 "tower_n_01": {
                     "tower_n_01": [
                         "lt_01_04"
@@ -100089,11 +100421,6 @@
                 "tower_n_10": {
                     "tower_n_10": [
                         "lt_10_03"
-                    ]
-                },
-                "tower_n_12": {
-                    "tower_n_12": [
-                        "lt_12_03"
                     ]
                 },
                 "tower_n_01": {
